@@ -1,5 +1,6 @@
 * @ethereum-optimism/platforms-team
 
+/.github/ @ethereum-optimism/cloud-security
 /.github/workflows/ @ethereum-optimism/platforms-team @ethereum-optimism/cloud-security
 /renovate.json @ethereum-optimism/platforms-team @ethereum-optimism/cloud-security
 /.github/dependency-review-config.yml @ethereum-optimism/platforms-team @ethereum-optimism/cloud-security
@@ -10,3 +11,4 @@
 /.github/scripts/   @ethereum-optimism/cloud-security
 /.github/CODEOWNERS @ethereum-optimism/cloud-security
 /.github/chainguard/ @ethereum-optimism/cloud-security
+/.policy.yml @ethereum-optimism/cloud-security
