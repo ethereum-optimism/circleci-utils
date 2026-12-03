@@ -11,4 +11,3 @@
 /.github/scripts/   @ethereum-optimism/cloud-security
 /.github/CODEOWNERS @ethereum-optimism/cloud-security
 /.github/chainguard/ @ethereum-optimism/cloud-security
-/.policy.yml @ethereum-optimism/cloud-security
